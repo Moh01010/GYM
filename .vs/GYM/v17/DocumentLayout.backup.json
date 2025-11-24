@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GYM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\data\\design-time factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\data\\design-time factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\data\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\data\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\migrations\\20251123194138_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\migrations\\20251123194138_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\workoutprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\workoutprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|d:\\gym\\gym\\models\\workoutprogramexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D0614F-EA9A-4D0C-8529-E828A803B6D9}|GYM\\GYM.csproj|solutionrelative:gym\\models\\workoutprogramexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251123194138_init.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Migrations\\20251123194138_init.cs",
+              "RelativeDocumentMoniker": "GYM\\Migrations\\20251123194138_init.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Migrations\\20251123194138_init.cs",
+              "RelativeToolTip": "GYM\\Migrations\\20251123194138_init.cs",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAcwJkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:41:39.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Design-time Factory.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Data\\Design-time Factory.cs",
+              "RelativeDocumentMoniker": "GYM\\Data\\Design-time Factory.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Data\\Design-time Factory.cs*",
+              "RelativeToolTip": "GYM\\Data\\Design-time Factory.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:41:18.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Program.cs",
+              "RelativeDocumentMoniker": "GYM\\Program.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Program.cs",
+              "RelativeToolTip": "GYM\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:19:03.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\GYM\\GYM\\appsettings.json",
+              "RelativeDocumentMoniker": "GYM\\appsettings.json",
+              "ToolTip": "D:\\GYM\\GYM\\appsettings.json*",
+              "RelativeToolTip": "GYM\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T19:15:14.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GymDbContext.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Data\\GymDbContext.cs",
+              "RelativeDocumentMoniker": "GYM\\Data\\GymDbContext.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Data\\GymDbContext.cs",
+              "RelativeToolTip": "GYM\\Data\\GymDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:58:48.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\OrderItem.cs",
+              "RelativeToolTip": "GYM\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:41:34.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\Product.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\Product.cs",
+              "RelativeToolTip": "GYM\\Models\\Product.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:34:37.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\Order.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\Order.cs",
+              "RelativeToolTip": "GYM\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:26:32.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkoutProgramExercise.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\WorkoutProgramExercise.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\WorkoutProgramExercise.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\WorkoutProgramExercise.cs",
+              "RelativeToolTip": "GYM\\Models\\WorkoutProgramExercise.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:14:33.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\Exercise.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\Exercise.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\Exercise.cs",
+              "RelativeToolTip": "GYM\\Models\\Exercise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:09:19.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorkoutProgram.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\WorkoutProgram.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\WorkoutProgram.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\WorkoutProgram.cs",
+              "RelativeToolTip": "GYM\\Models\\WorkoutProgram.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:58:46.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\GYM\\GYM\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GYM\\Models\\User.cs",
+              "ToolTip": "D:\\GYM\\GYM\\Models\\User.cs",
+              "RelativeToolTip": "GYM\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:17:38.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
